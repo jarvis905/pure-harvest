@@ -1,3 +1,7 @@
+# PureHarvest Project
+
+This project is an e-commerce website for a family business for selling organic fruits and vegetables.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
